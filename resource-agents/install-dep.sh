@@ -1,1 +1,1 @@
-dnf install -y libqb-devel 
+dnf install -y libqb-devel
